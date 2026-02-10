@@ -1,0 +1,20 @@
+# Environment files with secrets
+explorer/.env
+faucet/.env
+
+# Terraform
+infra/terraform/.terraform/
+infra/terraform/terraform.tfstate
+infra/terraform/terraform.tfstate.backup
+infra/terraform/tfplan
+infra/terraform/.terraform.lock.hcl
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+*.swp
+
+Add_Telegram_Members/
+

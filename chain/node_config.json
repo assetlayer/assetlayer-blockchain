@@ -1,0 +1,23 @@
+{
+  "http-host": "0.0.0.0",
+  "http-port": 9650,
+  "staking-port": 9651,
+  "public-ip-resolution-service": "opendns",
+  "network-id": 42069,
+  "api-admin-enabled": true,
+  "api-info-enabled": true,
+  "api-health-enabled": true,
+  "index-enabled": true,
+  "log-level": "info",
+  "log-display-level": "info",
+  "db-type": "leveldb",
+  "staking-enabled": true,
+  "health-check-frequency": "2s",
+  "snow-sample-size": 3,
+  "snow-quorum-size": 2,
+  "snow-rogue-commit-threshold": 6,
+  "snow-virtuous-commit-threshold": 5,
+  "benchlist-duration": "15m",
+  "benchlist-fail-threshold": 10,
+  "benchlist-min-failing-duration": "5m"
+}
